@@ -1,5 +1,12 @@
 ## Highlight
 
+### Custom highlight example
+
+```vim
+hi CocExplorerNormalFloatBorder guifg=#414347 guibg=#272B34
+hi CocExplorerNormalFloat guibg=#272B34
+```
+
 ### Floating window
 
 - CocExplorerNormalFloat: highlight for floating window background.
@@ -11,7 +18,8 @@
 - CocExplorerOmitSymbol: highlight for omit symbol
 - CocExplorerLabel: floating labeling attributes
 
-### Source General
+### Source common
+
 - CocExplorerTimeAccessed
 - CocExplorerTimeModified
 - CocExplorerTimeCreated
@@ -35,8 +43,8 @@
 - CocExplorerFileFullpath
 - CocExplorerFileFilename
 - CocExplorerFileDirectory
-- CocExplorerFileDirectoryExpanded
-- CocExplorerFileDirectoryCollapsed
+- CocExplorerFileDirectoryExpanded (default: CocExplorerFileDirectory)
+- CocExplorerFileDirectoryCollapsed (default: CocExplorerFileDirectory)
 - CocExplorerFileLinkTarget
 - CocExplorerFileGitStage
 - CocExplorerFileGitUnstage
