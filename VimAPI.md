@@ -1,6 +1,6 @@
 ## Vim API
 
-### explorer.action
+### explorer.doAction
 
 Arguments:
 
