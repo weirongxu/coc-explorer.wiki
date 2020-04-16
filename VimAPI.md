@@ -14,9 +14,9 @@ Arguments:
 Examples:
 
 ```vim
-:call CocAction('runCommand', 'explorer.action', 0, ['expandable?', 'expand', 'open'])
-:call CocAction('runCommand', 'explorer.action', 0, ['nodeNext'], 'n', 5)
-:call CocAction('runCommand', 'explorer.action', 0, ['reveal'])
+:call CocAction('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
+:call CocAction('runCommand', 'explorer.doAction', 0, ['nodeNext'], 'n', 5)
+:call CocAction('runCommand', 'explorer.doAction', 0, ['reveal'])
 ```
 
 ### explorer.getNodeInfo
