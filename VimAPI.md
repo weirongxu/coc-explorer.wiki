@@ -4,38 +4,38 @@
 
 Arguments:
 
-| name       | type       | default | description                    |
-| ---------- | ---------- | ------- | ------------------------------ |
-| bufnr      | >= 0       | 0       | Bufnr, or 0 for current buffer |
-| actions    | string[]   |         |                                |
-| actionMode | 'n' \| 'v' | 'n'     |                                |
-| count      | number     | 1       |                                |
+| name       | type                                                                | default   | description                    |
+| ---------- | ------------------------------------------------------------------- | --------- | ------------------------------ |
+| bufnr      | >= 0                                                                | 0         | Bufnr, or 0 for current buffer |
+| position   | 'current' \| 'root' \| ['relative', number] \| ['absolute', number] | 'current' | Bufnr, or 0 for current buffer |
+| actions    | string[]                                                            |           |                                |
+| actionMode | 'n' \| 'v'                                                          | 'n'       |                                |
+| count      | number                                                              | 1         |                                |
 
 Examples:
 
 ```vim
-:call CocAction('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
-:call CocAction('runCommand', 'explorer.doAction', 0, ['nodeNext'], 'n', 5)
-:call CocAction('runCommand', 'explorer.doAction', 0, ['reveal'])
+:call CocAction('runCommand', 'explorer.doAction', 0, 'current', ['expandable?', 'expand', 'open'])
+:call CocAction('runCommand', 'explorer.doAction', 0, 'current', ['nodeNext'], 'n', 5)
+:call CocAction('runCommand', 'explorer.doAction', 0, 'current', ['reveal'])
 ```
 
 ### explorer.getNodeInfo
 
 Arguments:
 
-| name      | type                                            | default   | description                    |
-| --------- | ----------------------------------------------- | --------- | ------------------------------ |
-| bufnr     | >= 0                                            | 0         | Bufnr, or 0 for current buffer |
-| position  | 'current' \| 'root' \| 'relative' \| 'absolute' | 'current' |                                |
-| lineIndex | number \| null                                  | null      |                                |
+| name     | type                                                                | default   | description                    |
+| -------- | ------------------------------------------------------------------- | --------- | ------------------------------ |
+| bufnr    | >= 0                                                                | 0         | Bufnr, or 0 for current buffer |
+| position | 'current' \| 'root' \| ['relative', number] \| ['absolute', number] | 'current' | Bufnr, or 0 for current buffer |
 
 Examples:
 
 ```vim
-:echo CocAction('runCommand', 0, 'explorer.getNodeInfo')
-:echo CocAction('runCommand', 0, 'explorer.getNodeInfo', 'root')
-:echo CocAction('runCommand', 0, 'explorer.getNodeInfo', 'relative', 2)
-:echo CocAction('runCommand', 0, 'explorer.getNodeInfo', 'absolute', 5)
+:echo CocAction('runCommand', 'explorer.getNodeInfo', 0)
+:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, 'root')
+:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, ['relative', 2])
+:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, ['absolute', 5])
 ```
 
 ### explorer.getIcon
