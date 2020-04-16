@@ -1,5 +1,5 @@
 Welcome to the coc-explorer wiki!
 
 - [Highlight](./Highlight)
-- [Vim API](./Vim API)
+- [VimAPI](./VimAPI)
 - [Screenshot](./Screenshot)
