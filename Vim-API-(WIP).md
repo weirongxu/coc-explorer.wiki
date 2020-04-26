@@ -1,13 +1,22 @@
 ## Vim API
 
-### Base type
+### Base types
 
-Types:
+#### ExplorerFinder
 
-| name           | type                                                 | description                                |
-| -------------- | ---------------------------------------------------- | ------------------------------------------ |
-| ExplorerFinder | 'closest' \| number >= 0                             | Closest, or bufnr, or 0 for current buffer |
-| Position       | 'current' \| number \| ['relative', number, string?] |                                            |
+type：'closest' \| number >= 0
+
+Closest, or bufnr, or 0 for current buffer
+
+#### Position
+
+type: 'current' \| number \| ['relative', number, string?]
+
+- 'current': The current cursor line
+- number: The absolute line index
+- ['relative', number, string?]: The relative cursor index
+  - parameter 2: The relative line index
+  - parameter 3: Explorer source type
 
 ### explorer.doAction
 
