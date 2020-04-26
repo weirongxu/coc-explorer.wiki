@@ -26,7 +26,7 @@ Arguments:
 | -------------- | -------------- | ----------- | ----------- |
 | explorerFinder | ExplorerFinder |             |             |
 | actions        | string[]       |             |             |
-| positions      | [ Position ]   | ['current'] |             |
+| positions      | Position[]     | ['current'] |             |
 | actionMode     | 'n' \| 'v'     | 'n'         |             |
 | count          | number         | 1           |             |
 
