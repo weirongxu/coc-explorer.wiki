@@ -1,33 +1,42 @@
 ## Vim API
 
+### Base type
+
+Types:
+
+| name           | type                                                 | description                                |
+| -------------- | ---------------------------------------------------- | ------------------------------------------ |
+| ExplorerFinder | 'closest' \| number >= 0                             | Closest, or bufnr, or 0 for current buffer |
+| Position       | 'current' \| number \| ['relative', number, string?] |                                            |
+
 ### explorer.doAction
 
 Arguments:
 
-| name       | type                                                                | default   | description                    |
-| ---------- | ------------------------------------------------------------------- | --------- | ------------------------------ |
-| bufnr      | >= 0                                                                | 0         | Bufnr, or 0 for current buffer |
-| position   | 'current' \| 'root' \| ['relative', number] \| ['absolute', number] | 'current' | Bufnr, or 0 for current buffer |
-| actions    | string[]                                                            |           |                                |
-| actionMode | 'n' \| 'v'                                                          | 'n'       |                                |
-| count      | number                                                              | 1         |                                |
+| name           | type           | default     | description |
+| -------------- | -------------- | ----------- | ----------- |
+| explorerFinder | ExplorerFinder |             |             |
+| actions        | string[]       |             |             |
+| positions      | [ Position ]   | ['current'] |             |
+| actionMode     | 'n' \| 'v'     | 'n'         |             |
+| count          | number         | 1           |             |
 
 Examples:
 
 ```vim
-:call CocAction('runCommand', 'explorer.doAction', 0, 'current', ['expandable?', 'expand', 'open'])
-:call CocAction('runCommand', 'explorer.doAction', 0, 'current', ['nodeNext'], 'n', 5)
-:call CocAction('runCommand', 'explorer.doAction', 0, 'current', ['reveal'])
+:call CocAction('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
+:call CocAction('runCommand', 'explorer.doAction', 0, ['nodeNext'], [5])
+:call CocAction('runCommand', 'explorer.doAction', 'closest', ['reveal'], ['relative', 0, 'file'])
 ```
 
 ### explorer.getNodeInfo
 
 Arguments:
 
-| name     | type                                                                | default   | description                    |
-| -------- | ------------------------------------------------------------------- | --------- | ------------------------------ |
-| bufnr    | >= 0                                                                | 0         | Bufnr, or 0 for current buffer |
-| position | 'current' \| 'root' \| ['relative', number] \| ['absolute', number] | 'current' | Bufnr, or 0 for current buffer |
+| name           | type           | default   | description |
+| -------------- | -------------- | --------- | ----------- |
+| explorerFinder | ExplorerFinder |           |             |
+| position       | Position       | 'current' |             |
 
 Examples:
 
@@ -57,7 +66,7 @@ Return:
 }
 
 " or
-v:null " when icon not found
+v:null " when icon is not found
 ```
 
 Examples:
