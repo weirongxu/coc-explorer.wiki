@@ -15,8 +15,8 @@ type: `'current' \| number \| ['relative', number, string?]`
 - `'current'`: The current cursor line
 - `number`: The absolute line index
 - `['relative', number, string?]`: The relative cursor index
-  - parameter 2: The relative line index
-  - parameter 3: Explorer source type
+  - subparameter 2 `number`: The relative line index
+  - subparameter 3 `string?`: Explorer source type
 
 ### explorer.doAction
 
