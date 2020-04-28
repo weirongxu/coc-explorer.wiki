@@ -4,19 +4,23 @@
 
 #### ExplorerFinder
 
-type：`'closest' \| number >= 0`
+Type：`'closest' | number >= 0`
 
 Closest, or bufnr, or 0 for current buffer
 
 #### Position
 
-type: `'current' \| number \| ['relative', number, string?]`
+Type: `'current' | number | ['relative', number, string?]`
 
 - `'current'`: The current cursor line
 - `number`: The absolute line index
 - `['relative', number, string?]`: The relative line index
   - subparameter 2 `number`: The relative line index
   - subparameter 3 `string?`: Explorer source type
+
+#### Action
+
+Type: `string | {'name': string, 'args': string[]}`
 
 ### explorer.doAction
 
@@ -25,7 +29,7 @@ Arguments:
 | name           | type           | default     | description |
 | -------------- | -------------- | ----------- | ----------- |
 | explorerFinder | ExplorerFinder |             |             |
-| actions        | string[]       |             |             |
+| actions        | Action[]       |             |             |
 | positions      | Position[]     | ['current'] |             |
 | actionMode     | 'n' \| 'v'     | 'n'         |             |
 | count          | number         | 1           |             |
