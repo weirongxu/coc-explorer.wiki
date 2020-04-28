@@ -1,14 +1,14 @@
-## Vim API
+# Vim API
 
-### Base types
+## Base types
 
-#### ExplorerFinder
+### ExplorerFinder
 
 Type：`'closest' | number >= 0`
 
 Closest, or bufnr, or 0 for current buffer
 
-#### Position
+### Position
 
 Type: `'current' | number | ['relative', number, string?]`
 
@@ -18,9 +18,13 @@ Type: `'current' | number | ['relative', number, string?]`
   - subparameter 2 `number`: The relative line index
   - subparameter 3 `string?`: Explorer source type
 
-#### Action
+### Action
 
 Type: `string | {'name': string, 'args': string[]}`
+
+----
+
+## API List
 
 ### explorer.doAction
 
