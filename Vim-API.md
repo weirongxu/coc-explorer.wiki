@@ -22,7 +22,7 @@ Type: `'current' | number | ['relative', number, string?]`
 
 Type: `string | {'name': string, 'args': string[]}`
 
-----
+---
 
 ## API List
 
@@ -43,7 +43,7 @@ Examples:
 ```vim
 :call CocAction('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
 :call CocAction('runCommand', 'explorer.doAction', 0, ['nodeNext'], [5])
-:call CocAction('runCommand', 'explorer.doAction', 'closest', ['reveal'], ['relative', 0, 'file'])
+:call CocAction('runCommand', 'explorer.doAction', 'closest', ['reveal'], [['relative', 0, 'file']])
 ```
 
 ### explorer.getNodeInfo
@@ -59,7 +59,7 @@ Examples:
 
 ```vim
 :echo CocAction('runCommand', 'explorer.getNodeInfo', 0)
-:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, ['relative', 2, 'file'])
+:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, [['relative', 2, 'file']])
 ```
 
 ### explorer.getIcon
