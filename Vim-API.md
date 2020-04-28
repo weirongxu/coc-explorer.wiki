@@ -59,9 +59,7 @@ Examples:
 
 ```vim
 :echo CocAction('runCommand', 'explorer.getNodeInfo', 0)
-:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, 'root')
-:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, ['relative', 2])
-:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, ['absolute', 5])
+:echo CocAction('runCommand', 'explorer.getNodeInfo', 0, ['relative', 2, 'file'])
 ```
 
 ### explorer.getIcon
