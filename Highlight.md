@@ -9,57 +9,86 @@ hi CocExplorerNormalFloat guibg=#272B34
 
 ### Floating window
 
-- CocExplorerNormalFloat: highlight for floating window background.
-- CocExplorerNormalFloatBorder: highlight for floating window border.
+| Group name                   | Link to                | Description                |
+| ---------------------------- | ---------------------- | -------------------------- |
+| CocExplorerNormalFloat       | NormalFloat            | floating window background |
+| CocExplorerNormalFloatBorder | CocExplorerNormalFloat | floating window border     |
 
 ### Other
 
-- CocExplorerSelectUI: highlight for select UI on statusline
-- CocExplorerOmitSymbol: highlight for omit symbol
-- CocExplorerLabel: floating labeling attributes
+| Group name            | Link to        | Description                           |
+| --------------------- | -------------- | ------------------------------------- |
+| CocExplorerSelectUI   |                | highlight for select UI on statusline |
+| CocExplorerOmitSymbol | SpecialComment |                                       |
+| CocExplorerLabel      | Label          | floating labeling attributes          |
 
 ### Source common
 
-- CocExplorerTimeAccessed
-- CocExplorerTimeModified
-- CocExplorerTimeCreated
+| Group name              | Link to    | Description |
+| ----------------------- | ---------- | ----------- |
+| CocExplorerTimeAccessed | Identifier |             |
+| CocExplorerTimeModified | Identifier |             |
+| CocExplorerTimeCreated  | Identifier |             |
+| CocExplorerIndentLine   | Comment    |             |
 
 ### Buffer
 
-- CocExplorerBufferRoot
-- CocExplorerBufferExpandIcon
-- CocExplorerBufferNameVisible
-- CocExplorerBufferBufname
-- CocExplorerBufferModified
-- CocExplorerBufferBufnr
-- CocExplorerBufferReadonly
-- CocExplorerBufferFullpath
+| Group name                   | Link to   | Description |
+| ---------------------------- | --------- | ----------- |
+| CocExplorerBufferRoot        | Constant  |             |
+| CocExplorerBufferExpandIcon  | Directory |             |
+| CocExplorerBufferNameVisible | String    |             |
+| CocExplorerBufferBufname     | Comment   |             |
+| CocExplorerBufferModified    | Operator  |             |
+| CocExplorerBufferBufnr       | Special   |             |
+| CocExplorerBufferReadonly    | Operator  |             |
+| CocExplorerBufferFullpath    | Comment   |             |
 
 ### File
 
-- CocExplorerFileRoot
-- CocExplorerFileRootName
-- CocExplorerFileExpandIcon
-- CocExplorerFileFullpath
-- CocExplorerFileFilename
-- CocExplorerFileDirectory
-- CocExplorerFileDirectoryExpanded (default: CocExplorerFileDirectory)
-- CocExplorerFileDirectoryCollapsed (default: CocExplorerFileDirectory)
-- CocExplorerFileLinkTarget
-- CocExplorerFileGitStage
-- CocExplorerFileGitUnstage
-- CocExplorerIndentLine
-- CocExplorerFileClip
-- CocExplorerFileSize
-- CocExplorerFileReadonly
-- CocExplorerFileDiagnosticError
-- CocExplorerFileDiagnosticWarning
+| Group name                        | Link to                  | Description |
+| --------------------------------- | ------------------------ | ----------- |
+| CocExplorerFileRoot               | Constant                 |             |
+| CocExplorerFileRootName           | Identifier               |             |
+| CocExplorerFileExpandIcon         | Directory                |             |
+| CocExplorerFileFullpath           | Comment                  |             |
+| CocExplorerFileFilename           | Ignore                   |             |
+| CocExplorerFileDirectory          | Directory                |             |
+| CocExplorerFileDirectoryExpanded  | CocExplorerFileDirectory |             |
+| CocExplorerFileDirectoryCollapsed | CocExplorerFileDirectory |             |
+| CocExplorerFileLinkTarget         | Comment                  |             |
+| CocExplorerFileGitStage           | Comment                  |             |
+| CocExplorerFileGitUnstage         | Operator                 |             |
+| CocExplorerFileClip               | Statement                |             |
+| CocExplorerFileSize               | Constant                 |             |
+| CocExplorerFileReadonly           | Operator                 |             |
+| CocExplorerFileModified           | Operator                 |             |
+| CocExplorerFileDiagnosticError    | CocErrorSign             |             |
+| CocExplorerFileDiagnosticWarning  | CocWarningSign           |             |
+
+### Bookmark
+
+| Group name                    | Link to   | Description |
+| ----------------------------- | --------- | ----------- |
+| CocExplorerBookmarkRoot       | Constant  |             |
+| CocExplorerBookmarkExpandIcon | Directory |             |
+| CocExplorerBookmarkFilename   | String    |             |
+| CocExplorerBookmarkFullpath   | Special   |             |
+| CocExplorerBookmarkPosition   | Comment   |             |
+| CocExplorerBookmarkLine       |           |             |
+| CocExplorerBookmarkAnnotation | Comment   |             |
 
 ### Help
 
-- CocExplorerHelpLine
-- CocExplorerHelpMappingKey
-- CocExplorerHelpAction
-- CocExplorerHelpArg
-- CocExplorerHelpDescription
-- CocExplorerHelpConditional
+| Group name                 | Link to     | Description |
+| -------------------------- | ----------- | ----------- |
+| CocExplorerHelpLine        | Operator    |             |
+| CocExplorerHelpHint        | Comment     |             |
+| CocExplorerHelpTitle       | Boolean     |             |
+| CocExplorerHelpSubTitle    | Label       |             |
+| CocExplorerHelpMappingKey  | PreProc     |             |
+| CocExplorerHelpAction      | Identifier  |             |
+| CocExplorerHelpColumn      | Identifier  |             |
+| CocExplorerHelpArg         | Identifier  |             |
+| CocExplorerHelpDescription | Comment     |             |
+| CocExplorerHelpConditional | Conditional |             |
