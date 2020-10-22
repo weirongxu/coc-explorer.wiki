@@ -57,8 +57,10 @@ hi CocExplorerNormalFloat guibg=#272B34
 | CocExplorerFileDirectoryExpanded  | CocExplorerFileDirectory |             |
 | CocExplorerFileDirectoryCollapsed | CocExplorerFileDirectory |             |
 | CocExplorerFileLinkTarget         | Comment                  |             |
-| CocExplorerFileGitStage           | Comment                  |             |
-| CocExplorerFileGitUnstage         | Operator                 |             |
+| CocExplorerFileGitStaged          | Comment                  |             |
+| CocExplorerFileGitUnstaged        | Operator                 |             |
+| CocExplorerFileGitRootStaged      | Comment                  |             |
+| CocExplorerFileGitRootUnstaged    | Operator                 |             |
 | CocExplorerFileClip               | Statement                |             |
 | CocExplorerFileSize               | Constant                 |             |
 | CocExplorerFileReadonly           | Operator                 |             |
