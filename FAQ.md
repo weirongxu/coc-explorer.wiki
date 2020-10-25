@@ -8,15 +8,15 @@ let g:indent_guides_exclude_filetypes = ['coc-explorer']
 let g:indentLine_fileTypeExclude = ['coc-explorer']
 ```
 
-## I wanna apply coc-explorer settings in .vimrc
+## I want to apply coc-explorer settings in .vimrc
 
 Check out the `coc.nvim` help documentation, `:h coc#config()` or `:h g:coc_user_config`
 
-## Why my file icon has not color?
+## Why is my file icon not colored?
 
-Note: The `explorer.icon.enableVimDevicons` option is doesn't support color.
+Note: The `explorer.icon.enableVimDevicons` option doesn't support color.
 
-When you only turn on the `explorer.icon.enableNerdfont`, if there is still no color, you need to enable the 24-bit RGB color in vim.
+If you turn on `explorer.icon.enableNerdfont`, and there is still no color, you need to enable the 24-bit RGB color in vim.
 
 The below command may help.
 ```sh
