@@ -17,8 +17,12 @@ nmap <leader>e :CocCommand explorer --preset normal<CR>
 
 ## Usage
 
-By default, `coc-explorer` shows the whole current working directory. You can change the working directory to a folder by pressing `enter` on the folder. To expand a folder with opening it, use the `l` key.
+By default, `coc-explorer` shows the whole current working directory. You can change the working directory to a folder by pressing `enter` on a folder. To expand a folder or open a file, use the `l` key. To unexpand a folder use the `h` key. You can use `j` or `k` to move the cursor up or down.
 
 ## More tips
 
-TODO
+* `r` to rename the folder or file the cursor is currently on
+* `d` to move the folder or file the cursor is currently on to the trash (has confirmation)
+* `D` to permanatly delete the folder or file the cursor (has confirmation)
+* `c`, `x`, and `p` to copy, cut, and paste, respectively
+* Get more useful binds by pressing the `?` key
