@@ -46,27 +46,45 @@ hi CocExplorerNormalFloat guibg=#272B34
 
 ### File
 
-| Group name                        | Link to                  | Description |
-| --------------------------------- | ------------------------ | ----------- |
-| CocExplorerFileRoot               | Constant                 |             |
-| CocExplorerFileRootName           | Identifier               |             |
-| CocExplorerFileExpandIcon         | Directory                |             |
-| CocExplorerFileFullpath           | Comment                  |             |
-| CocExplorerFileFilename           | Ignore                   |             |
-| CocExplorerFileDirectory          | Directory                |             |
-| CocExplorerFileDirectoryExpanded  | CocExplorerFileDirectory |             |
-| CocExplorerFileDirectoryCollapsed | CocExplorerFileDirectory |             |
-| CocExplorerFileLinkTarget         | Comment                  |             |
-| CocExplorerFileGitStaged          | Comment                  |             |
-| CocExplorerFileGitUnstaged        | Operator                 |             |
-| CocExplorerFileGitRootStaged      | Comment                  |             |
-| CocExplorerFileGitRootUnstaged    | Operator                 |             |
-| CocExplorerFileClip               | Statement                |             |
-| CocExplorerFileSize               | Constant                 |             |
-| CocExplorerFileReadonly           | Operator                 |             |
-| CocExplorerFileModified           | Operator                 |             |
-| CocExplorerFileDiagnosticError    | CocErrorSign             |             |
-| CocExplorerFileDiagnosticWarning  | CocWarningSign           |             |
+| Group name                               | Link to                  | Description |
+| ---------------------------------------- | ------------------------ | ----------- |
+| CocExplorerFileRoot                      | Constant                 |             |
+| CocExplorerFileRootName                  | Identifier               |             |
+| CocExplorerFileExpandIcon                | Directory                |             |
+| CocExplorerFileFullpath                  | Comment                  |             |
+| CocExplorerFileFilename                  | Ignore                   |             |
+| CocExplorerFileDirectory                 | Directory                |             |
+| CocExplorerFileDirectoryExpanded         | CocExplorerFileDirectory |             |
+| CocExplorerFileDirectoryCollapsed        | CocExplorerFileDirectory |             |
+| CocExplorerFileLinkTarget                | Comment                  |             |
+| CocExplorerFileGitStaged                 | Comment                  |             |
+| CocExplorerFileGitUnstaged               | Operator                 |             |
+| CocExplorerFileGitRootStaged             | Comment                  |             |
+| CocExplorerFileGitRootUnstaged           | Operator                 |             |
+| CocExplorerFileClip                      | Statement                |             |
+| CocExplorerFileSize                      | Constant                 |             |
+| CocExplorerFileReadonly                  | Operator                 |             |
+| CocExplorerFileModified                  | Operator                 |             |
+| CocExplorerFileDiagnosticError           | CocErrorSign             |             |
+| CocExplorerFileDiagnosticWarning         | CocWarningSign           |             |
+| CocExplorerFileFilenameDiagnosticError   | CocErrorSign             |             |
+| CocExplorerFilefilenameDiagnosticWarning | CocWarningSign           |             |
+
+### Git Filename Colors
+| Group name                  | Link to                     | Description |
+| --------------------------- | --------------------------- | ----------- |
+| CocExplorerGitPathChange    |                             |             |
+| CocExplorerGitContentChange |                             |             |
+| CocExplorerGitRenamed       | CocExplorerGitPathChange    |             |
+| CocExplorerGitCopied        | CocExplorerGitPathChange    |             |
+| CocExplorerGitAdded         | CocExplorerGitPathChange    |             |
+| CocExplorerGitUntracked     | CocExplorerGitPathChange    |             |
+| CocExplorerGitUnmodified    | CocExplorerGitPathChange    |             |
+| CocExplorerGitUnmerged      | CocExplorerGitPathChange    |             |
+| CocExplorerGitMixed         | CocExplorerGitContentChange |             |
+| CocExplorerGitModified      | CocExplorerGitContentChange |             |
+| CocExplorerGitDeleted       |                             |             |
+| CocExplorerGitIgnored       |                             |             |
 
 ### Bookmark
 
