@@ -68,7 +68,7 @@ hi CocExplorerNormalFloat guibg=#272B34
 | CocExplorerFileDiagnosticError           | CocErrorSign             |             |
 | CocExplorerFileDiagnosticWarning         | CocWarningSign           |             |
 | CocExplorerFileFilenameDiagnosticError   | CocErrorSign             |             |
-| CocExplorerFilefilenameDiagnosticWarning | CocWarningSign           |             |
+| CocExplorerFileFilenameDiagnosticWarning | CocWarningSign           |             |
 
 ### Git Filename Colors
 | Group name                  | Link to                     | Description |
