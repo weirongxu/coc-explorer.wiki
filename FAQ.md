@@ -31,7 +31,7 @@ The error message is probably
 ```
 Error: Cannot find module 'trash'
 ```
-Related issues: #369, #163
+Related issues: https://github.com/weirongxu/coc-explorer/issues/369, https://github.com/weirongxu/coc-explorer/issues/163
 
 Solution: Clear the npm cache and reinstall coc-explorer again
 ```sh
