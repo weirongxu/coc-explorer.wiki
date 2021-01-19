@@ -22,7 +22,7 @@ By default, `coc-explorer` shows the whole current working directory. You can ch
 ## More tips
 
 * `r` to rename the folder or file the cursor is currently on
-* `d` to move the folder or file the cursor is currently on to the trash (has confirmation)
-* `D` to permanently delete the folder or file the cursor (has confirmation)
-* `c`, `x`, and `p` to copy, cut, and paste, respectively
+* `df` to move the folder or file the cursor is currently on to the trash (has confirmation)
+* `dF` to permanently delete the folder or file the cursor (has confirmation)
+* `yy`, `dd`, and `p` to copy, cut, and paste, respectively
 * Learn more useful binds by pressing the `?` key
