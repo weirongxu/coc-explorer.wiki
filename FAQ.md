@@ -22,3 +22,18 @@ The below command may help.
 ```sh
 TERM="xterm-256color" vim -c 'set termguicolors | set background=dark'
 ```
+
+## Failed to install coc-explorer
+
+Failed to install the trash can or other modules, cause can't install the coc-explorer.
+
+The error message is probably
+```
+Error: Cannot find module 'trash'
+```
+Related issues: #369, #163
+
+Solution: Clear the npm cache and reinstall coc-explorer again
+```sh
+npm cache clean --force
+```
