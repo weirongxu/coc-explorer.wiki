@@ -31,6 +31,9 @@ The error message is probably
 ```
 Error: Cannot find module 'trash'
 ```
+```
+[coc.nvim] Command: explorer not found
+```
 Related issues: https://github.com/weirongxu/coc-explorer/issues/369, https://github.com/weirongxu/coc-explorer/issues/163
 
 Solution: Clear the npm cache and reinstall coc-explorer again
