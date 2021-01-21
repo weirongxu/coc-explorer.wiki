@@ -8,7 +8,7 @@ let g:indent_guides_exclude_filetypes = ['coc-explorer']
 let g:indentLine_fileTypeExclude = ['coc-explorer']
 ```
 
-## How to automatically refresh git when gina changed
+## How to automatically refresh git when gina.vim changed
 ```vim
 function s:gina_change()
   if exists('#User#CocGitStatusChange')
