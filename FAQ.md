@@ -8,6 +8,16 @@ let g:indent_guides_exclude_filetypes = ['coc-explorer']
 let g:indentLine_fileTypeExclude = ['coc-explorer']
 ```
 
+## How to automatically refresh git when gina changed
+```vim
+function s:gina_change()
+  if exists('#User#CocGitStatusChange')
+    doautocmd <nomodeline> User CocGitStatusChange
+  endif
+endfunction
+call gina#core#emitter#subscribe('modified', function('s:gina_change'))
+```
+
 ## I want to apply coc-explorer settings in .vimrc
 
 Check out the `coc.nvim` help documentation, `:h coc#config()` or `:h g:coc_user_config`
