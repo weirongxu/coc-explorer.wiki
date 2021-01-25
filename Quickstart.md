@@ -8,11 +8,11 @@ Just run `:CocInstall coc-explorer` in the vim command line.
 
 ## Launching
 
-Run `:CocCommand explorer --preset normal` to launch `coc-explorer`. You can bind this to a key mapping, for example:
+Run `:CocCommand explorer` to launch `coc-explorer`. You can bind this to a key mapping, for example:
 
 ```vim
 " We bind it to <leader>e here, feel free to change this
-nmap <leader>e :CocCommand explorer --preset normal<CR>
+nmap <leader>e :CocCommand explorer<CR>
 ```
 
 ## Usage
