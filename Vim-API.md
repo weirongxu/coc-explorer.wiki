@@ -22,6 +22,14 @@ Type: `'current' | number | ['relative', number, string?]`
 
 Type: `string | {'name': string, 'args': string[]}`
 
+## CocAction(...)
+
+Run action of coc with args, more information `:h CocAction()`
+
+## CocActionAsync(...)
+
+Call CocAction without blocking vim. more information `:h CocActionAsync()`
+
 ---
 
 ## API List
@@ -41,9 +49,9 @@ Arguments:
 Examples:
 
 ```vim
-:call CocAction('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
-:call CocAction('runCommand', 'explorer.doAction', 0, ['nodeNext'], [5])
-:call CocAction('runCommand', 'explorer.doAction', 'closest', ['reveal'], [['relative', 0, 'file']])
+:call CocActionAsync('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
+:call CocActionAsync('runCommand', 'explorer.doAction', 0, ['nodeNext'], [5])
+:call CocActionAsync('runCommand', 'explorer.doAction', 'closest', ['reveal'], [['relative', 0, 'file']])
 ```
 
 ### explorer.getNodeInfo
