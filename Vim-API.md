@@ -1,5 +1,8 @@
 # Vim API
 
+_Note: Vim may be blocked when using `CocAction` in autocmd,_  
+https://github.com/neoclide/coc.nvim/wiki/F.A.Q#my-vim-is-blocked-sometimes
+
 ## Base types
 
 ### ExplorerFinder
