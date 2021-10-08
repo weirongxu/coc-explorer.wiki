@@ -24,11 +24,9 @@ Check out the `coc.nvim` help documentation, `:h coc#config()` or `:h g:coc_user
 
 ## Why is my file icon not colored?
 
-Note: The `explorer.icon.enableVimDevicons` option doesn't support color.
+When `explorer.icon.source` option is `vim-devicons` or `nerdfont.vim` doesn't support color. Here is recommended to use https://github.com/lambdalisue/glyph-palette.vim
 
-If you turn on `explorer.icon.enableNerdfont`, and there is still no color, you need to enable the 24-bit RGB color in vim.
-
-The below command may help.
+Otherwise if color is still not displayed, then you need to enable the 24-bit RGB color in vim. The below command may help.
 ```sh
 TERM="xterm-256color" vim -c 'set termguicolors | set background=dark'
 ```
