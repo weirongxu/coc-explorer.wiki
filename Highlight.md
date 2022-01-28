@@ -54,7 +54,7 @@ autocmd ColorScheme *
 | CocExplorerFileRootName                  | Identifier               |             |
 | CocExplorerFileExpandIcon                | Directory                |             |
 | CocExplorerFileFullpath                  | Comment                  |             |
-| CocExplorerFileFilename                  | Ignore                   |             |
+| CocExplorerFileFilename                  | Normal                   |             |
 | CocExplorerFileDirectory                 | Directory                |             |
 | CocExplorerFileDirectoryExpanded         | CocExplorerFileDirectory |             |
 | CocExplorerFileDirectoryCollapsed        | CocExplorerFileDirectory |             |
