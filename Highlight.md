@@ -59,10 +59,6 @@ autocmd ColorScheme *
 | CocExplorerFileDirectoryExpanded         | CocExplorerFileDirectory |             |
 | CocExplorerFileDirectoryCollapsed        | CocExplorerFileDirectory |             |
 | CocExplorerFileLinkTarget                | Comment                  |             |
-| CocExplorerFileGitStaged                 | Comment                  |             |
-| CocExplorerFileGitUnstaged               | Operator                 |             |
-| CocExplorerFileGitRootStaged             | Comment                  |             |
-| CocExplorerFileGitRootUnstaged           | Operator                 |             |
 | CocExplorerFileClip                      | Statement                |             |
 | CocExplorerFileSize                      | Constant                 |             |
 | CocExplorerFileReadonly                  | Operator                 |             |
@@ -72,7 +68,7 @@ autocmd ColorScheme *
 | CocExplorerFileFilenameDiagnosticError   | CocErrorSign             |             |
 | CocExplorerFileFilenameDiagnosticWarning | CocWarningSign           |             |
 
-### Git Filename Colors
+### Git Colors
 | Group name                  | Link to                     | Description |
 | --------------------------- | --------------------------- | ----------- |
 | CocExplorerGitPathChange    |                             |             |
