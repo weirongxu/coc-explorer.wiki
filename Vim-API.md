@@ -52,8 +52,13 @@ Arguments:
 Examples:
 
 ```vim
+# Execute `expand` or `open` action at the current cursor position
 :call CocActionAsync('runCommand', 'explorer.doAction', 0, ['expandable?', 'expand', 'open'])
+
+# Execute `nodeNext` action at line 5
 :call CocActionAsync('runCommand', 'explorer.doAction', 0, ['nodeNext'], [5])
+
+# Execute action at line 0 of file source
 :call CocActionAsync('runCommand', 'explorer.doAction', 'closest', ['reveal'], [['relative', 0, 'file']])
 ```
 
