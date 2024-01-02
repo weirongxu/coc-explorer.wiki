@@ -1,3 +1,7 @@
+## How to enable icons?
+
+Enable the option `explorer.icon.enableNerdfont` in `:CocConfig` and change your terminal font to one of the [Nerdfont](https://www.nerdfonts.com/).
+
 ## Use with Yggdroot/indentLine or nathanaelkane/vim-indent-guides
 
 ```vim
@@ -8,7 +12,7 @@ let g:indent_guides_exclude_filetypes = ['coc-explorer']
 let g:indentLine_fileTypeExclude = ['coc-explorer']
 ```
 
-## How to automatically refresh git when gina.vim changed
+## How to automatically refresh git when gina.vim changed?
 ```vim
 function s:gina_change()
   if exists('#User#CocGitStatusChange')
@@ -18,7 +22,7 @@ endfunction
 call gina#core#emitter#subscribe('modified', function('s:gina_change'))
 ```
 
-## I want to apply coc-explorer settings in .vimrc
+## I want to apply coc-explorer settings in .vimrc.
 
 Check out the `coc.nvim` help documentation, `:h coc#config()` or `:h g:coc_user_config`
 
@@ -31,7 +35,7 @@ Otherwise if color is still not displayed, then you need to enable the 24-bit RG
 TERM="xterm-256color" vim -c 'set termguicolors | set background=dark'
 ```
 
-## Failed to install coc-explorer
+## Failed to install coc-explorer.
 
 Failed to install the trash can or other modules, cause can't install the coc-explorer.
 
